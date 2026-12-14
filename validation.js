@@ -8,5 +8,5 @@ export function normalizeTitle(value) {
 export function normalizeMinutes(value) {
   if (typeof value !== 'number' || !Number.isFinite(value)) return null;
   if (!Number.isInteger(value)) return null;
-  return value >= 1 && value <= 240 ? value : null;
+  return value >= 0 && value <= 240 ? value : null;
 }
